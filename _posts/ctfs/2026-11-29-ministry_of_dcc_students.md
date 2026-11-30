@@ -3,7 +3,7 @@ title: 防衛省サイバーコンテスト2026 U-25学生大会
 description: 防衛省サイバーコンテスト2026 U-25学生大会 初参加記録
 date: 2026-11-29 18:48:00 +0900
 categories: [CyberSecurity, CTF]
-tags: []
+tags: [mofdccu25_2026]
 ---
 
 # 防衛省サイバーコンテスト2026 U-25学生大会
@@ -30,9 +30,9 @@ tags: []
 | Programming |      1/4      |
 |    OSINT    |      2/3      |
 |     Pwn     |      3/4      |
-|    総数     |     15/28     |
+|    総数     |     15/27     |
 
-## Writeup
+## Writeups
 
 > 解いていた時のメモは箇条書きで適当なため，整えたものを少しづつ載せていく予定です．
 > {: .prompt-info }
