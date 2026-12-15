@@ -1,5 +1,5 @@
 ---
-title: Daily-AlpacaHack 「c++ pwn: struct vector」Hard Writeup
+title: 'Daily-AlpacaHack 「c++ pwn: struct vector」Hard Writeup'
 description: .bss 上のBOFと，std::vector の内部ポインタ書き換えによるAARを組み合わせたPwn問題
 date: 2026-12-15 20:50:00 +0900
 categories: [CyberSecurity, CTF]
