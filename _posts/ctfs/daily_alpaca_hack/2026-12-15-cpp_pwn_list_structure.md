@@ -1,7 +1,7 @@
 ---
 title: 'Daily-AlpacaHack 「c++ pwn: list structure」Hard Writeup'
 description: '.bss 上のBOFと，std::list の番兵ノードを偽ノードとして再利用する手法を組み合わせたPwn問題'
-date: 2026-12-15 21:11:00 +0900
+date: 2026-12-16 00:10:00 +0900
 categories: [CyberSecurity, CTF]
 tags: [alpacahack, pwn, cpp]
 mermaid: true
