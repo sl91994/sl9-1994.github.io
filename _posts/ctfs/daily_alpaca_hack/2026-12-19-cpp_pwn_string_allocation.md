@@ -1,7 +1,7 @@
 ---
 title: 'Daily-AlpacaHack 「c++ pwn: string allocation」Hard Writeup'
 description: 'std::string のSSO/Heap挙動を利用したBOFによる，SIGSEGV / SISABRT シグナルを発火させるPwn問題'
-date: 2026-12-19 20:50:00 +0900
+date: 2026-12-20 00:02:00 +0900
 categories: [CyberSecurity, CTF]
 tags: [alpacahack, pwn, cpp]
 ---
