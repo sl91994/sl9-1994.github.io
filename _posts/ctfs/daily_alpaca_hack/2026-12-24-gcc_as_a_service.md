@@ -128,8 +128,6 @@ sh -c 'cat$IFS*.h' collect2 ...
 
 「Cowsay Jail」のおかげでスムーズに解けた~!
 
-- [daily_alpaca-misc-medium-cowsay_jail](../202610/daily_alpaca-misc-medium-cowsay_jail.md)
-
 ## References
 
 [^1]: [Fetching Title#hwht](https://man7.org/linux/man-pages/man1/gcc.1.html)
