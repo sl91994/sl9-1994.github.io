@@ -1,7 +1,7 @@
 ---
 title: 'Daily-AlpacaHack 「gcc as a service」Hard Writeup'
 description: 'gccのオプションとIFSシェル変数を用いて任意コマンド実行に繋げるMisc問題'
-date: 2026-12-26 00:02:00 +0900
+date: 2026-12-27 00:02:00 +0900
 categories: [CyberSecurity, CTF]
 tags: [alpacahack, misc, vuln/command_injection]
 ---
